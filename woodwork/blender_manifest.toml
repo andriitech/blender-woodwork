@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "woodwork"
+version = "0.1.0"
+name = "Woodwork"
+tagline = "Parametric cabinets, worktops, shop drawings and cut lists"
+maintainer = "Woodwork for Blender contributors"
+type = "add-on"
+tags = ["Object", "Modeling"]
+blender_version_min = "4.2.0"
+license = ["SPDX:MIT"]
+
+[permissions]
+files = "Writes cut lists and shop drawings to the folder you choose"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]
